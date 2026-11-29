@@ -13,5 +13,6 @@
   "max_distance_from_center": { //The max distance can be defined in both horizontal and vertical values. Max for both is 1024. (Up from vanilla 128)
     "horizontal": 512,
     "vertical": 1024
-  }
+  },
+  "solid_sphere_radius": 6 //Total amount of solid blocks needed to place the structure. Can cause lag with higher numbers.
 }
