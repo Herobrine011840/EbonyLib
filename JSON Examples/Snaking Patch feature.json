@@ -1,0 +1,31 @@
+{ //Creates a large patch similar to the Vegetation patch that places blocks in a random web.
+  "type": "ebonylib:snaking_patch",
+  "config": {
+    "number_of_spread_blocks": 512, //The total number of blocks that make up the patch
+    "decorator_chance": 0.095, //Chance for placing a decorator when exposed to air
+    "block": "minecraft:sculk",
+    "can_replace": "#minecraft:base_stone_overworld", //Blocks repleaceable by the patch
+    "branch_chance": 0.05, //Chance of the patch branching off
+    "max_radius": 13, //Max size of the patch
+    "decorator_block": [ //Blocks to place atop the patch
+      {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:sculk_vein",
+          "Properties": {
+            "down": "true"
+          }
+        }
+      },
+      {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:candle",
+          "Properties": {
+            "count": "4"
+          }
+        }
+      }
+    ]
+  }
+}
