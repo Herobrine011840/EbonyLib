@@ -1,0 +1,46 @@
+{ //An example on how to use the Short Branch trunk placer.
+  "type": "minecraft:tree",
+  "config": {
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_leaves"
+      }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_log"
+      }
+    },
+    "force_dirt": true,
+    "ignore_vines": true,
+    "foliage_placer": {
+      "type": "minecraft:blob_foliage_placer",
+      "offset": 0,
+      "radius": 2
+    },
+    "trunk_placer": {
+      "type": "ebonylib:short_branch_trunk_placer",
+      "base_height": 8,
+      "height_rand_a": 3,
+      "height_rand_b": 1,
+      "start_height": 4, //How far above the bottom of the tree that branches start
+      "top_height": 2, //How far below the top that branches end
+      "branch_chance": 0.55 //Chance for a single branch to spawn on a log
+    },
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 2,
+      "lower_size": 0,
+      "upper_size": 2
+    },
+    "decorators": []
+  }
+}
