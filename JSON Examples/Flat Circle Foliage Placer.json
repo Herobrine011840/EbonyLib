@@ -1,0 +1,44 @@
+{ //This is an example of how to use the Flat Circle Foliage Placer
+  "type": "minecraft:tree",
+  "config": {
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_leaves"
+      }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_log"
+      }
+    },
+    "force_dirt": false,
+    "ignore_vines": true,
+    "foliage_placer": {
+      "type": "ebonylib:flat_circle_foliage_placer", //Only uses vanilla values
+      "radius": 2,
+      "offset": 0
+    },
+    "trunk_placer": {
+      "type": "minecraft:straight_trunk_placer",
+      "base_height": 9,
+      "height_rand_a": 3,
+      "height_rand_b": 3
+    },
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 0,
+      "lower_size": 0,
+      "upper_size": 0,
+      "min_clipped_height": 4
+    },
+    "decorators": []
+  }
+}
