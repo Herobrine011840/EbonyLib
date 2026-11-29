@@ -1,0 +1,17 @@
+{ //Creates a small pond of water that builds up terrain to hold back water. The pond will also follow terrain and create small waterfalls and creeks.
+  "type": "ebonylib:water_pond",
+  "config": {
+    "fluid": { //The liquid to place
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:water",
+        "Properties": {
+          "level": "0"
+        }
+      }
+    },
+    "max_depth": 2, //The maximum depth that the water pond can carve out for itself
+    "scale": 1, //Size of the water pond
+    "replaceable_blocks": "#minecraft:dirt" //Blocks this feature can replace
+  }
+}
