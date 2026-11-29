@@ -1,0 +1,65 @@
+{ //Creates a large patch of ore and rock no unlike the Overworld's copper and iron veins.
+  "type": "ebonylib:ore_veins",
+  "config": {
+    "discard_ores_on_air_exposure": false, //Same as vanilla
+    "radius": { //Total area of all patchs of ore vein
+      "min": 8,
+      "max": 35
+    },
+    "scale": 1, //Size
+    "ore_density": 0.7, //How frequent clusters of ores are
+    "ore_block": [ //The ore block that places in clusters. Works like vanilla.
+      {
+        "state": {
+          "Name": "minecraft:lapis_block"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:base_stone_overworld"
+        }
+      }
+    ],
+    "ore_trace_block": [ //A "trace" version of the ore that spawns in larger clusters.
+      {
+        "state": {
+          "Name": "minecraft:lapis_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:stone_ore_replaceables"
+        }
+      },
+      {
+        "state": {
+          "Name": "minecraft:deepslate_lapis_ore"
+        },
+        "target": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "minecraft:deepslate_ore_replaceables"
+        }
+      }
+    ],
+    "host_rocks": [ //The primary rock the ore vein is made of. All ores, traces, and secondary host rocks place inside of this. Selects one block from the list at random.
+      "minecraft:tuff",
+      "minecraft:granite"
+    ],
+    "secondary_host_rocks": [ //A rarer block that spawns in smaller patches in the vein.
+      "minecraft:diorite"
+    ],
+    "secondary_host_rock_chance": 0.5, //Chance for there to be a secondary host rock
+    "host_rocks_replaceable": "#minecraft:base_stone_overworld", //Blocks that the host rocks can replace
+    "thickness": { //Patch width
+      "min": 2,
+      "max": 4
+    },
+    "segment_length": { //Patch length
+      "min": 9,
+      "max": 20
+    },
+    "gap_length": { //The size of gaps between ore vein patches
+      "min": 0,
+      "max": 2
+    },
+    "max_branches": 7 //Max amount of ore vein Patches in a single group
+  }
+}
