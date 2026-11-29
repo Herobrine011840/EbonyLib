@@ -1,0 +1,46 @@
+{ //An example on how to use the Weird Branching trunk placer.
+  "type": "minecraft:tree",
+  "config": {
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_leaves"
+      }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_log"
+      }
+    },
+    "force_dirt": false,
+    "ignore_vines": true,
+    "foliage_placer": {
+      "type": "minecraft:acacia_foliage_placer",
+      "radius": 3,
+      "offset": 0
+    },
+    "trunk_placer": {
+      "type": "ebonylib:weird_branching_trunk_placer",
+      "base_height": 5,
+      "height_rand_a": 2,
+      "height_rand_b": 1,
+      "tree_weirdness": 1, //Determines how crazy the trunk looks. can be a value between 0.1-2, with higher numbers creating more twists and weirdness.
+      "weirdness_start_height": 3 //How far above the tree before it starts twisting.
+    },
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 0,
+      "lower_size": 0,
+      "upper_size": 0,
+      "min_clipped_height": 4
+    },
+    "decorators": []
+  }
+}
