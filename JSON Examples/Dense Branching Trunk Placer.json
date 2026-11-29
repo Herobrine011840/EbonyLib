@@ -1,0 +1,54 @@
+{ //This is an example of how to use the Dense Branching Trunk Placer.
+  "type": "minecraft:tree",
+  "config": {
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_leaves"
+      }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_log"
+      }
+    },
+    "force_dirt": false,
+    "ignore_vines": true,
+    "foliage_placer": {
+      "type": "minecraft:blob_foliage_placer",
+      "radius": 2,
+      "offset": 0
+    },
+    "trunk_placer": {
+      "type": "ebonylib:dense_branching_trunk_placer",
+      "base_height": 9,
+      "height_rand_a": 3,
+      "height_rand_b": 7,
+      "branch_success_chance": 0.1, //Branches place in all 8 directions on every layer above the start height and below the end offset. This number determines the percent chance that a single direction succeeds and rolls for every branch.
+      "branch_length": { //Horizontal length of branches
+        "type": "minecraft:uniform",
+        "value": {
+          "min_inclusive": 1,
+          "max_inclusive": 3
+        }
+      },
+      "branch_start_height": 3, //How far above the bottom that branches start
+      "branch_end_offset": 1 //How far below the top that the branches end
+    },
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 0,
+      "lower_size": 0,
+      "upper_size": 0,
+      "min_clipped_height": 4
+    },
+    "decorators": []
+  }
+}
