@@ -1,0 +1,43 @@
+{ //This is an example of how to use the Flat Top Foliage Placer.
+  "type": "minecraft:tree",
+  "config": {
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:dirt"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_leaves"
+      }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:oak_log"
+      }
+    },
+    "force_dirt": true,
+    "ignore_vines": true,
+    "foliage_placer": {
+      "type": "ebonylib:flat_top_foliage_placer", //Only uses vanilla parameters
+      "offset": 0,
+      "radius": 3
+    },
+    "trunk_placer": {
+      "type": "minecraft:straight_trunk_placer",
+      "base_height": 8,
+      "height_rand_a": 3,
+      "height_rand_b": 1
+    },
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 2,
+      "lower_size": 0,
+      "upper_size": 2
+    },
+    "decorators": []
+  }
+}
