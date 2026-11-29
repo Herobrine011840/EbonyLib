@@ -1,5 +1,5 @@
-{ //This is an example of how to use the Large Jigsaw Structure type. It behaves exactly like the vanilla jigsaw structure type, but has virtually no limits.
-  "type": "ebonylib:large_jigsaw",
+{ //This is an example of how to use the Large and Grounded Jigsaw Structure type. It behaves exactly like the vanilla jigsaw structure type, but has virtually no limits. Grounded checks for a solid surface, which can allow placement on ground in sky osland or nether-like dimensions.
+  "type": "ebonylib:large_jigsaw", //Both Jigsaw structures use the same format.
   "biomes": "#minecraft:is_overworld",
   "step": "surface_structures",
   "terrain_adaptation": "none",
